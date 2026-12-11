@@ -114,7 +114,7 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
         # Keep the provider's original viewBox and default aspect-ratio
         # behavior so the entire graph, labels, and title remain visible.
         root_tag = replace_attribute(
-            root_tag, "preserveAspectRatio", "xMidYMid meet"
+            root_tag, "preserveAspectRatio", "none"
         )
         normalized = svg_text[:match.start()] + root_tag + svg_text[match.end():]
         ET.fromstring(normalized)
