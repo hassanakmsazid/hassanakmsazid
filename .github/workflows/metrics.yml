@@ -13,12 +13,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-card-refresh
+  cancel-in-progress: false
+
 jobs:
   update-streak:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v7
+
+      - name: Synchronize with the latest main branch
+        run: git pull --rebase origin main
 
       - name: Generate contribution streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
@@ -42,5 +49,4 @@ jobs:
           fi
 
           git commit -m "chore: refresh profile cards [skip ci]"
-          git pull --rebase origin main
           git push origin HEAD:main
