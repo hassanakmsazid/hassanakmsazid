@@ -20,33 +20,44 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:START -->
 ## TECH STACK & TOOLS
 
-I prefer to highlight the tools I actively use and the workflows I've explored hands-on, rather than list technologies I haven't worked with yet.
+*Technologies and workflows I use across software development and applied AI.*
 
 ### Comfortable With
 
 **Programming & Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="44" alt="Python, Visual Studio Code and GitHub" />
+  <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="42" alt="Python, Visual Studio Code and GitHub" />
   <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="40" alt="Google Colab" title="Google Colab" />
 </p>
 
-Python is my primary language for programming and experimentation. I use Google Colab and VS Code as development environments, with GitHub for managing and sharing projects.
-
-**Applied AI & Integration**
+**AI Platforms & LLM Engineering**
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/openrouter/6467F2" height="40" alt="OpenRouter" title="OpenRouter" />
   <img src="https://cdn.simpleicons.org/nvidia/76B900" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
 </p>
 
-I experiment with hosted language models and LLM APIs, integrating different models and testing how they behave in practical workflows. My hands-on work includes prompt engineering, RAG pipelines, AI-agent workflows, LLM memory systems, and vector-database integration.
+**Applied AI Workflows**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LLM_API_Integration-214A68?style=flat-square" height="22" alt="LLM API Integration" />
+  <img src="https://img.shields.io/badge/Model_Experimentation-214A68?style=flat-square" height="22" alt="Model Experimentation" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-214A68?style=flat-square" height="22" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/RAG-214A68?style=flat-square" height="22" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-214A68?style=flat-square" height="22" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/LLM_Memory_Systems-214A68?style=flat-square" height="22" alt="LLM Memory Systems" />
+  <img src="https://img.shields.io/badge/Vector_Database_Integration-214A68?style=flat-square" height="22" alt="Vector Database Integration" />
+</p>
 
 ### Familiar With
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="44" alt="Java and Git" />
+  <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="42" alt="Java and Git" />
 </p>
 
-I have a working familiarity with Java fundamentals and Git version control, and continue to strengthen both through practice.
+<p align="left">
+  <img src="https://img.shields.io/badge/OOP_Fundamentals-34495E?style=flat-square" height="22" alt="OOP Fundamentals" />
+  <img src="https://img.shields.io/badge/Version_Control-34495E?style=flat-square" height="22" alt="Version Control" />
+</p>
 <!-- TECH_STACK:END -->
