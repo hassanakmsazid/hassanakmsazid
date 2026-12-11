@@ -38,8 +38,8 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 > **AI Platforms & LLM Engineering**
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/openrouter.webp" width="42" height="42" alt="OpenRouter square logo" title="OpenRouter" />
-  <img src="https://www.nvidia.com/content/nvidiaGDC/us/en_US/ai/home/jcr%3Acontent/root/responsivegrid/nv_container_458544446/nv_container/nv_teaser_copy.coreimg.jpeg/1786339857029/nvidia-nim-ari.jpeg" width="42" height="42" alt="NVIDIA NIM square product mark" title="NVIDIA NIM" />
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/openrouter.webp" height="42" alt="OpenRouter logo" title="OpenRouter" />
+  <img src="https://www.nvidia.com/content/nvidiaGDC/jp/ja_JP/solutions/ai/agentic-ai/_jcr_content/root/responsivegrid/nv_container_copy_10/nv_container/nv_teaser.coreimg.jpeg/1761623067638/nvidia-nim-ari.jpeg" height="42" alt="NVIDIA NIM product mark" title="NVIDIA NIM" />
 </p>
 
 <p align="left">
