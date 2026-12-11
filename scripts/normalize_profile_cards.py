@@ -113,12 +113,8 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
         root_tag = replace_attribute(root_tag, "height", str(CARD_HEIGHT))
         # Keep the provider's original viewBox and default aspect-ratio
         # behavior so the entire graph, labels, and title remain visible.
-        root_tag = re.sub(
-            r'\s+preserveAspectRatio\s*=\s*([\"']).*?\1',
-            "",
-            root_tag,
-            count=1,
-            flags=re.DOTALL,
+        root_tag = replace_attribute(
+            root_tag, "preserveAspectRatio", "xMidYMid meet"
         )
         normalized = svg_text[:match.start()] + root_tag + svg_text[match.end():]
         ET.fromstring(normalized)
