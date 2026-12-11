@@ -71,10 +71,10 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- GITHUB_ACTIVITY:START -->
 ## GITHUB ACTIVITY & ENGINEERING METRICS
 
-### CONTRIBUTION HISTORY & CONSISTENCY
+### CONTRIBUTION HISTORY
 
 <p align="center">
-  <img src="./metrics/isocalendar.svg" width="100%" alt="Full-year GitHub isometric contribution calendar with consistency insights" />
+  <img src="./metrics/calendar.svg" width="100%" alt="GitHub contribution calendar for the current year, styled in a blue gradient" />
 </p>
 
 ### ENGINEERING OUTPUT & CONTRIBUTION STREAK
