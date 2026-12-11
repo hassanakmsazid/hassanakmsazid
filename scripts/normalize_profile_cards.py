@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """Fetch the four profile cards and normalize their intrinsic SVG dimensions.
 
-Each generated card uses a 480 x 260 SVG canvas. The original card artwork is
-preserved and scaled to the common canvas so GitHub renders all four cards at
-the same aspect ratio without HTML height overrides.
+The provider artwork and data are retained, but each output SVG receives the
+same 480 x 260 intrinsic canvas. This changes the image files themselves,
+not the README's HTML display boxes.
 """
 
 from __future__ import annotations
 
-import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -65,7 +64,10 @@ SOURCES = {
 
 
 def fetch_text(url: str) -> str:
-    request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "image/svg+xml,*/*"})
+    request = Request(
+        url,
+        headers={"User-Agent": USER_AGENT, "Accept": "image/svg+xml,*/*"},
+    )
     with urlopen(request, timeout=45) as response:
         if response.status != 200:
             raise RuntimeError(f"Request failed ({response.status}) for {url}")
@@ -81,32 +83,23 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
 
     local_tag = root.tag.rsplit("}", 1)[-1].lower()
     if local_tag != "svg":
-        raise RuntimeError(f"{source_name} returned an unexpected root element: {root.tag}")
-
-    opening = re.search(r"<svg\\b[^>]*>", svg_text, flags=re.IGNORECASE | re.DOTALL)
-    if not opening:
-        raise RuntimeError(f"Could not locate the SVG root tag in {source_name}")
-
-    tag = opening.group(0)
-
-    def set_attribute(current_tag: str, name: str, value: str) -> str:
-        pattern = re.compile(
-            r"(?<![\\w:-])" + re.escape(name) + r"\\s*=\\s*([\\\"']).*?\\1",
-            flags=re.DOTALL,
+        raise RuntimeError(
+            f"{source_name} returned an unexpected root element: {root.tag}"
         )
-        replacement = f'{name}="{value}"'
-        if pattern.search(current_tag):
-            return pattern.sub(replacement, current_tag, count=1)
-        return current_tag[:-1] + f' {replacement}>'
 
-    tag = set_attribute(tag, "width", str(CARD_WIDTH))
-    tag = set_attribute(tag, "height", str(CARD_HEIGHT))
-    tag = set_attribute(tag, "preserveAspectRatio", "none")
+    # Preserve the SVG namespace and make the generated file's actual
+    # intrinsic dimensions identical. preserveAspectRatio=none lets the
+    # artwork fill this common canvas instead of retaining the old ratio.
+    ET.register_namespace("", "http://www.w3.org/2000/svg")
+    ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
+    root.set("width", str(CARD_WIDTH))
+    root.set("height", str(CARD_HEIGHT))
+    root.set("viewBox", f"0 0 {CARD_WIDTH} {CARD_HEIGHT}")
+    root.set("preserveAspectRatio", "none")
 
-    normalized = svg_text[: opening.start()] + tag + svg_text[opening.end() :]
-    # Parse again after editing to make sure the saved file remains valid SVG.
+    normalized = ET.tostring(root, encoding="unicode")
     ET.fromstring(normalized)
-    return normalized
+    return normalized + "\n"
 
 
 def main() -> int:
@@ -120,7 +113,9 @@ def main() -> int:
 
     streak_source = ROOT / "metrics" / "streak.svg"
     if not streak_source.is_file():
-        raise RuntimeError("metrics/streak.svg is missing; the streak action must run first.")
+        raise RuntimeError(
+            "metrics/streak.svg is missing; the streak action must run first."
+        )
     generated["streak.svg"] = normalize_svg(
         streak_source.read_text(encoding="utf-8"), "metrics/streak.svg"
     )
@@ -128,7 +123,10 @@ def main() -> int:
     for filename, content in generated.items():
         destination = CARD_DIR / filename
         destination.write_text(content, encoding="utf-8")
-        print(f"Wrote {destination.relative_to(ROOT)} ({CARD_WIDTH}x{CARD_HEIGHT})")
+        print(
+            f"Wrote {destination.relative_to(ROOT)} "
+            f"({CARD_WIDTH}x{CARD_HEIGHT})"
+        )
 
     return 0
 
