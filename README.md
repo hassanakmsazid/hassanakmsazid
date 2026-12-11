@@ -96,7 +96,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-        <img src="./metrics/cards/commit-activity.svg" width="100%" alt="Commit activity graph for the last 31 days" />
+        <img src="./metrics/cards/commit-activity-fit.svg" width="100%" alt="Commit activity graph for the last 31 days" />
       </a>
     </td>
   </tr>
