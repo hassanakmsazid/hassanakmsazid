@@ -20,29 +20,33 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:START -->
 ## TECH STACK & TOOLS
 
+I prefer to highlight the tools I actively use and the workflows I've explored hands-on, rather than list technologies I haven't worked with yet.
+
 ### Comfortable With
 
+**Programming & Development**
+
 <p align="left">
-  <img src="https://cdn.simpleicons.org/python/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="Python" title="Python" />
-  <img src="https://cdn.simpleicons.org/googlecolab/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="Google Colab" title="Google Colab" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="Visual Studio Code" title="Visual Studio Code" />
-  <img src="https://cdn.simpleicons.org/github/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.simpleicons.org/openrouter/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="OpenRouter" title="OpenRouter" />
-  <img src="https://cdn.simpleicons.org/nvidia/EAF7FF?size=40#gh-dark-mode-only" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
-  <img src="https://cdn.simpleicons.org/python/18324B?size=40#gh-light-mode-only" height="40" alt="Python" title="Python" />
-  <img src="https://cdn.simpleicons.org/googlecolab/18324B?size=40#gh-light-mode-only" height="40" alt="Google Colab" title="Google Colab" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode/18324B?size=40#gh-light-mode-only" height="40" alt="Visual Studio Code" title="Visual Studio Code" />
-  <img src="https://cdn.simpleicons.org/github/18324B?size=40#gh-light-mode-only" height="40" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.simpleicons.org/openrouter/18324B?size=40#gh-light-mode-only" height="40" alt="OpenRouter" title="OpenRouter" />
-  <img src="https://cdn.simpleicons.org/nvidia/18324B?size=40#gh-light-mode-only" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
+  <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="44" alt="Python, Visual Studio Code and GitHub" />
+  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="40" alt="Google Colab" title="Google Colab" />
 </p>
+
+Python is my primary language for programming and experimentation. I use Google Colab and VS Code as development environments, with GitHub for managing and sharing projects.
+
+**Applied AI & Integration**
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/openrouter/6467F2" height="40" alt="OpenRouter" title="OpenRouter" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
+</p>
+
+I experiment with hosted language models and LLM APIs, integrating different models and testing how they behave in practical workflows. My hands-on work includes prompt engineering, RAG pipelines, AI-agent workflows, LLM memory systems, and vector-database integration.
 
 ### Familiar With
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/java/67DFF2?size=40#gh-dark-mode-only" height="40" alt="Java" title="Java" />
-  <img src="https://cdn.simpleicons.org/git/67DFF2?size=40#gh-dark-mode-only" height="40" alt="Git" title="Git" />
-  <img src="https://cdn.simpleicons.org/java/087C98?size=40#gh-light-mode-only" height="40" alt="Java" title="Java" />
-  <img src="https://cdn.simpleicons.org/git/087C98?size=40#gh-light-mode-only" height="40" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="44" alt="Java and Git" />
 </p>
+
+I have a working familiarity with Java fundamentals and Git version control, and continue to strengthen both through practice.
 <!-- TECH_STACK:END -->
