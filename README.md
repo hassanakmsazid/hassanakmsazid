@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Hassan A. K. M. Sazid - Banner" />
+</div>
+
+<br />
+
+<!-- ABOUT_ME:START -->
+<!-- We will build the About Me & Focused Fields dashboard here next -->
+<!-- ABOUT_ME:END -->
+
 ## Hi there 👋
 
 <!--
