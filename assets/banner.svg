@@ -1,0 +1,363 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .eyebrow {
+      font: 700 12.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      fill: #67E8F9;
+      letter-spacing: 3.4px;
+    }
+    .name-text {
+      font: 800 50px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      letter-spacing: 0.8px;
+    }
+    .headline-text {
+      font: 700 25.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      letter-spacing: 0.4px;
+    }
+    .focus-text {
+      font: 500 16.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      letter-spacing: 0.35px;
+    }
+    .uni-text {
+      font: 600 14.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      fill: #A5F3FC;
+      letter-spacing: 1px;
+    }
+
+    .grid-drift {
+      animation: gridScroll 16s linear infinite;
+    }
+    .aura-breathe {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: auraPulse 6s ease-in-out infinite alternate;
+    }
+    .sheen-sweep {
+      animation: sheenMove 8s ease-in-out infinite;
+    }
+    .border-scan-top {
+      animation: scanRight 5.5s ease-in-out infinite;
+    }
+    .border-scan-bot {
+      animation: scanLeft 5.5s ease-in-out infinite;
+    }
+    .divider-spark {
+      animation: sparkGlide 4.2s ease-in-out infinite;
+    }
+    .flow-l {
+      stroke-dasharray: 55 245;
+      animation: dashLeft 3.8s linear infinite;
+    }
+    .flow-r {
+      stroke-dasharray: 55 245;
+      animation: dashRight 3.8s linear infinite;
+    }
+    .flow-slow-l {
+      stroke-dasharray: 35 205;
+      animation: dashLeft 5.4s linear infinite;
+    }
+    .flow-slow-r {
+      stroke-dasharray: 35 205;
+      animation: dashRight 5.4s linear infinite;
+    }
+    .pulse-fast {
+      animation: opacityPulse 2.4s ease-in-out infinite alternate;
+    }
+    .pulse-delay {
+      animation: opacityPulse 2.4s ease-in-out 1.2s infinite alternate;
+    }
+    .bokeh-1 { animation: floatParticle 7s ease-in-out infinite; }
+    .bokeh-2 { animation: floatParticle 9s ease-in-out 1.5s infinite; }
+    .bokeh-3 { animation: floatParticle 8s ease-in-out 3s infinite; }
+    .bokeh-4 { animation: floatParticle 10s ease-in-out 2s infinite; }
+
+    @keyframes gridScroll {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(40px, 40px); }
+    }
+    @keyframes auraPulse {
+      0% { opacity: 0.48; transform: scale(0.95); }
+      100% { opacity: 0.88; transform: scale(1.06); }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-450px) skewX(-22deg); opacity: 0; }
+      18% { opacity: 0.14; }
+      50% { opacity: 0.14; }
+      68% { transform: translateX(1350px) skewX(-22deg); opacity: 0; }
+      100% { transform: translateX(1350px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes scanRight {
+      0% { transform: translateX(-340px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @keyframes scanLeft {
+      0% { transform: translateX(1240px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(-340px); opacity: 0; }
+    }
+    @keyframes sparkGlide {
+      0% { transform: translateX(-220px); opacity: 0; }
+      25% { opacity: 1; }
+      75% { opacity: 1; }
+      100% { transform: translateX(220px); opacity: 0; }
+    }
+    @keyframes dashLeft {
+      0% { stroke-dashoffset: 300; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes dashRight {
+      0% { stroke-dashoffset: -300; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes opacityPulse {
+      0% { opacity: 0.35; }
+      100% { opacity: 1; }
+    }
+    @keyframes floatParticle {
+      0% { transform: translateY(18px); opacity: 0; }
+      30% { opacity: 0.85; }
+      70% { opacity: 0.85; }
+      100% { transform: translateY(-28px); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="blackBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#030A10"/>
+      <stop offset="55%" stop-color="#010306"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+
+    <radialGradient id="centerAura" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#0891B2" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="readabilityScrim" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#000000" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="headlineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="30%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#06B6D4" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#06B6D4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="horizonFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#06B6D4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#22D3EE" stroke-width="0.6" stroke-opacity="0.07"/>
+    </pattern>
+
+    <filter id="neonBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textHalo" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="halo"/>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="376" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="380" fill="url(#blackBg)"/>
+
+    <g class="grid-drift">
+      <rect x="-40" y="-40" width="1280" height="460" fill="url(#cyberGrid)"/>
+    </g>
+
+    <g opacity="0.55">
+      <g stroke="url(#horizonFade)" stroke-width="1">
+        <line x1="600" y1="245" x2="50" y2="380"/>
+        <line x1="600" y1="245" x2="210" y2="380"/>
+        <line x1="600" y1="245" x2="360" y2="380"/>
+        <line x1="600" y1="245" x2="490" y2="380"/>
+        <line x1="600" y1="245" x2="600" y2="380"/>
+        <line x1="600" y1="245" x2="710" y2="380"/>
+        <line x1="600" y1="245" x2="840" y2="380"/>
+        <line x1="600" y1="245" x2="990" y2="380"/>
+        <line x1="600" y1="245" x2="1150" y2="380"/>
+      </g>
+      <line x1="0" y1="280" x2="1200" y2="280" stroke="#22D3EE" stroke-width="0.8" stroke-opacity="0.16">
+        <animate attributeName="y1" values="260;380" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="260;380" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.24;0" dur="4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="0" y1="320" x2="1200" y2="320" stroke="#22D3EE" stroke-width="0.8" stroke-opacity="0.16">
+        <animate attributeName="y1" values="260;380" dur="4s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="260;380" dur="4s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.24;0" dur="4s" begin="2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <ellipse class="aura-breathe" cx="600" cy="185" rx="520" ry="155" fill="url(#centerAura)"/>
+
+    <g opacity="0.28">
+      <circle cx="600" cy="190" r="158" stroke="#06B6D4" stroke-width="1" stroke-dasharray="10 14 3 14">
+        <animateTransform attributeName="transform" type="rotate" from="0 600 190" to="360 600 190" dur="50s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="190" r="134" stroke="#22D3EE" stroke-width="1.4" stroke-dasharray="70 45 20 45">
+        <animateTransform attributeName="transform" type="rotate" from="360 600 190" to="0 600 190" dur="34s" repeatCount="indefinite"/>
+      </circle>
+      <g>
+        <ellipse cx="600" cy="190" rx="220" ry="62" stroke="#22D3EE" stroke-width="0.9" stroke-opacity="0.65" transform="rotate(-14 600 190)"/>
+        <ellipse cx="600" cy="190" rx="220" ry="62" stroke="#67E8F9" stroke-width="0.9" stroke-opacity="0.5" transform="rotate(14 600 190)"/>
+        <circle r="3" fill="#FFFFFF" filter="url(#neonBloom)">
+          <animateMotion path="M 386 243 A 220 62 -14 1 1 814 137 A 220 62 -14 1 1 386 243 Z" dur="9s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="2.8" fill="#22D3EE" filter="url(#neonBloom)">
+          <animateMotion path="M 814 243 A 220 62 14 1 0 386 137 A 220 62 14 1 0 814 243 Z" dur="11s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <g stroke-linecap="round" fill="none">
+      <path d="M 0 92 H 95 L 145 142 H 235" stroke="#0891B2" stroke-opacity="0.28" stroke-width="1.5"/>
+      <path d="M 0 190 H 195" stroke="#0891B2" stroke-opacity="0.3" stroke-width="1.5"/>
+      <path d="M 0 288 H 95 L 145 238 H 235" stroke="#0891B2" stroke-opacity="0.28" stroke-width="1.5"/>
+      <path d="M 40 42 H 150 L 185 77 H 265" stroke="#0891B2" stroke-opacity="0.2" stroke-width="1.2"/>
+      <path d="M 40 338 H 150 L 185 303 H 265" stroke="#0891B2" stroke-opacity="0.2" stroke-width="1.2"/>
+
+      <path class="flow-l" d="M 0 92 H 95 L 145 142 H 235" stroke="#22D3EE" stroke-width="2" filter="url(#neonBloom)"/>
+      <path class="flow-slow-l" d="M 0 190 H 195" stroke="#67E8F9" stroke-width="2" filter="url(#neonBloom)"/>
+      <path class="flow-l" d="M 0 288 H 95 L 145 238 H 235" stroke="#22D3EE" stroke-width="2" filter="url(#neonBloom)"/>
+
+      <circle r="3" fill="#FFFFFF" filter="url(#neonBloom)">
+        <animateMotion path="M 0 92 H 95 L 145 142 H 235" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.6" fill="#22D3EE" filter="url(#neonBloom)">
+        <animateMotion path="M 0 288 H 95 L 145 238 H 235" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g stroke-linecap="round" fill="none">
+      <path d="M 1200 92 H 1105 L 1055 142 H 965" stroke="#0891B2" stroke-opacity="0.28" stroke-width="1.5"/>
+      <path d="M 1200 190 H 1005" stroke="#0891B2" stroke-opacity="0.3" stroke-width="1.5"/>
+      <path d="M 1200 288 H 1105 L 1055 238 H 965" stroke="#0891B2" stroke-opacity="0.28" stroke-width="1.5"/>
+      <path d="M 1160 42 H 1050 L 1015 77 H 935" stroke="#0891B2" stroke-opacity="0.2" stroke-width="1.2"/>
+      <path d="M 1160 338 H 1050 L 1015 303 H 935" stroke="#0891B2" stroke-opacity="0.2" stroke-width="1.2"/>
+
+      <path class="flow-r" d="M 1200 92 H 1105 L 1055 142 H 965" stroke="#22D3EE" stroke-width="2" filter="url(#neonBloom)"/>
+      <path class="flow-slow-r" d="M 1200 190 H 1005" stroke="#67E8F9" stroke-width="2" filter="url(#neonBloom)"/>
+      <path class="flow-r" d="M 1200 288 H 1105 L 1055 238 H 965" stroke="#22D3EE" stroke-width="2" filter="url(#neonBloom)"/>
+
+      <circle r="3" fill="#FFFFFF" filter="url(#neonBloom)">
+        <animateMotion path="M 1200 92 H 1105 L 1055 142 H 965" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.6" fill="#22D3EE" filter="url(#neonBloom)">
+        <animateMotion path="M 1200 288 H 1105 L 1055 238 H 965" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g filter="url(#neonBloom)">
+      <circle class="pulse-fast" cx="235" cy="142" r="3.5" fill="#22D3EE"/>
+      <circle class="pulse-delay" cx="195" cy="190" r="3.5" fill="#FFFFFF"/>
+      <circle class="pulse-fast" cx="235" cy="238" r="3.5" fill="#22D3EE"/>
+
+      <circle class="pulse-delay" cx="965" cy="142" r="3.5" fill="#22D3EE"/>
+      <circle class="pulse-fast" cx="1005" cy="190" r="3.5" fill="#FFFFFF"/>
+      <circle class="pulse-delay" cx="965" cy="238" r="3.5" fill="#22D3EE"/>
+    </g>
+
+    <g filter="url(#neonBloom)">
+      <circle class="bokeh-1" cx="290" cy="285" r="2" fill="#22D3EE"/>
+      <circle class="bokeh-2" cx="220" cy="105" r="1.5" fill="#FFFFFF"/>
+      <circle class="bokeh-3" cx="910" cy="280" r="2" fill="#22D3EE"/>
+      <circle class="bokeh-4" cx="980" cy="110" r="1.5" fill="#FFFFFF"/>
+      <circle class="bokeh-2" cx="135" cy="240" r="1.8" fill="#67E8F9"/>
+      <circle class="bokeh-1" cx="1065" cy="245" r="1.8" fill="#67E8F9"/>
+    </g>
+
+    <ellipse cx="600" cy="190" rx="450" ry="150" fill="url(#readabilityScrim)"/>
+    <rect class="sheen-sweep" x="0" y="0" width="220" height="380" fill="url(#sheenGrad)"/>
+
+    <rect class="border-scan-top" x="0" y="1.5" width="320" height="2.5" fill="url(#beamGrad)" filter="url(#neonBloom)"/>
+    <rect class="border-scan-bot" x="0" y="376" width="320" height="2.5" fill="url(#beamGrad)" filter="url(#neonBloom)"/>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="376" rx="18" stroke="#164E63" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <g stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" filter="url(#neonBloom)">
+    <path d="M 20 44 V 20 H 44"/>
+    <path d="M 1156 20 H 1180 V 44"/>
+    <path d="M 20 336 V 360 H 44"/>
+    <path d="M 1156 360 H 1180 V 336"/>
+  </g>
+
+  <g stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.2">
+    <line x1="560" y1="10" x2="640" y2="10"/>
+    <line x1="560" y1="370" x2="640" y2="370"/>
+  </g>
+
+  <g>
+    <rect x="380" y="46" width="440" height="30" rx="15" fill="#041822" fill-opacity="0.82" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="600" y="65.5" text-anchor="middle" class="eyebrow">ENGINEERING · RESEARCH · INNOVATION</text>
+  </g>
+
+  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#22D3EE" opacity="0.5" filter="url(#textHalo)">Hassan A. K. M. Sazid</text>
+  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#FFFFFF">Hassan A. K. M. Sazid</text>
+
+  <text x="600" y="186" text-anchor="middle" class="headline-text" fill="#06B6D4" opacity="0.55" filter="url(#textHalo)">Building Production-Ready Intelligent Systems.</text>
+  <text x="600" y="186" text-anchor="middle" class="headline-text" fill="url(#headlineGrad)">Building Production-Ready Intelligent Systems.</text>
+
+  <g>
+    <rect x="310" y="213" width="580" height="1.6" rx="0.8" fill="url(#dividerGrad)"/>
+    <circle class="divider-spark" cx="600" cy="213.8" r="2.4" fill="#FFFFFF" filter="url(#neonBloom)"/>
+  </g>
+
+  <text x="600" y="254" text-anchor="middle" class="focus-text">
+    <tspan fill="#94A3B8">Focused on </tspan>
+    <tspan fill="#FFFFFF" font-weight="600">Applied AI &amp; ML Engineering</tspan>
+    <tspan fill="#22D3EE" font-weight="700"> · </tspan>
+    <tspan fill="#FFFFFF" font-weight="600">Software Engineering</tspan>
+    <tspan fill="#22D3EE" font-weight="700"> · </tspan>
+    <tspan fill="#FFFFFF" font-weight="600">Systems Design</tspan>
+  </text>
+
+  <g>
+    <line x1="365" y1="304" x2="395" y2="304" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2"/>
+    <circle cx="403" cy="304" r="2" fill="#22D3EE"/>
+    <text x="600" y="309" text-anchor="middle" class="uni-text">Computer Science Student at BRAC University</text>
+    <circle cx="797" cy="304" r="2" fill="#22D3EE"/>
+    <line x1="805" y1="304" x2="835" y2="304" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2"/>
+  </g>
+</svg>
