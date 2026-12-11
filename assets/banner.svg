@@ -8,7 +8,7 @@
       letter-spacing: 3.4px;
     }
     .name-text {
-      font: 500 68px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 600 68px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       letter-spacing: 0.8px;
     }
     .headline-text {
