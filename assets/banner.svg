@@ -1,6 +1,6 @@
 <svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <title>Hassan A. K. M. Sazid — Personal Brand Banner</title>
-  <desc>Personal portfolio banner for Hassan A. K. M. Sazid, using a photographic sky-blue accent palette.</desc>
+  <title>HASSAN A. K. M. SAZID — Personal Brand Banner</title>
+  <desc>Personal portfolio banner for HASSAN A. K. M. SAZID, using a photographic sky-blue accent palette.</desc>
   <style>
     .eyebrow {
       font: 700 15px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
@@ -335,8 +335,8 @@
     <text x="600" y="65.5" text-anchor="middle" class="eyebrow">ENGINEERING · RESEARCH · INNOVATION</text>
   </g>
 
-  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#73B7F0" opacity="0.5" filter="url(#textHalo)">Hassan A. K. M. Sazid</text>
-  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#FFFFFF">Hassan A. K. M. Sazid</text>
+  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#73B7F0" opacity="0.5" filter="url(#textHalo)">HASSAN A. K. M. SAZID</text>
+  <text x="600" y="136" text-anchor="middle" class="name-text" fill="#FFFFFF">HASSAN A. K. M. SAZID</text>
 
   <text x="600" y="186" text-anchor="middle" class="headline-text" fill="#5598D8" opacity="0.55" filter="url(#textHalo)">Building Production-Ready Intelligent Systems.</text>
   <text x="600" y="186" text-anchor="middle" class="headline-text" fill="url(#headlineGrad)">Building Production-Ready Intelligent Systems.</text>
