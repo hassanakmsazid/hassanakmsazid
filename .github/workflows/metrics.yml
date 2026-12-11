@@ -1,4 +1,5 @@
 name: Update Contribution Streak
+# Rebuild all card SVGs after source changes.
 # Refreshes provider SVGs and normalizes the generated card source files.
 
 on:
