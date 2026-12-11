@@ -1,24 +1,24 @@
 <svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .eyebrow {
-      font: 700 12.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 700 15px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       fill: #67E8F9;
       letter-spacing: 3.4px;
     }
     .name-text {
-      font: 800 50px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 800 68px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       letter-spacing: 0.8px;
     }
     .headline-text {
-      font: 700 25.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 700 32px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       letter-spacing: 0.4px;
     }
     .focus-text {
-      font: 500 16.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 500 20px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       letter-spacing: 0.35px;
     }
     .uni-text {
-      font: 600 14.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+      font: 600 17.5px 'Segoe UI', 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
       fill: #A5F3FC;
       letter-spacing: 1px;
     }
