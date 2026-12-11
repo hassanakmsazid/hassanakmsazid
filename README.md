@@ -38,8 +38,8 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 > **AI Platforms & LLM Engineering**
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/openrouter/6467F2" height="40" alt="OpenRouter" title="OpenRouter" />
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
+  <img src="https://openrouter.ai/brand/logos/transparent/horizontal/svg/horizontal-volt.svg" height="42" alt="OpenRouter official horizontal logo" title="OpenRouter" />
+  <img src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/03/nim-inference-microservices-1024x576.png" height="54" alt="NVIDIA NIM microservice mark" title="NVIDIA NIM" />
 </p>
 
 <p align="left">
