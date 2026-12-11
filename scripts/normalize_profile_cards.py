@@ -87,15 +87,50 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
             f"{source_name} returned an unexpected root element: {root.tag}"
         )
 
-    # Preserve the SVG namespace and make the generated file's actual
-    # intrinsic dimensions identical. preserveAspectRatio=none lets the
-    # artwork fill this common canvas instead of retaining the old ratio.
+    # The activity graph contains nested SVG and XHTML foreignObject markup.
+    # Preserve its provider-generated inner XML byte-for-byte: reserializing
+    # it with ElementTree changes namespace prefixes and can break rendering.
+    if source_name == "commit-activity.svg":
+        import re
+
+        match = re.search(r"<svg\b[^>]*>", svg_text, flags=re.IGNORECASE | re.DOTALL)
+        if not match:
+            raise RuntimeError("Could not locate commit graph SVG root element.")
+
+        root_tag = match.group(0)
+
+        def replace_attribute(tag: str, name: str, value: str) -> str:
+            pattern = re.compile(
+                r"(?<![\w:-])" + re.escape(name) + r"\s*=\s*([\"']).*?\1",
+                flags=re.DOTALL,
+            )
+            replacement = f'{name}="{value}"'
+            if pattern.search(tag):
+                return pattern.sub(replacement, tag, count=1)
+            return tag[:-1] + f' {replacement}>'
+
+        root_tag = replace_attribute(root_tag, "width", str(CARD_WIDTH))
+        root_tag = replace_attribute(root_tag, "height", str(CARD_HEIGHT))
+        # Keep the provider's original viewBox and default aspect-ratio
+        # behavior so the entire graph, labels, and title remain visible.
+        root_tag = re.sub(
+            r'\s+preserveAspectRatio\s*=\s*([\"']).*?\1',
+            "",
+            root_tag,
+            count=1,
+            flags=re.DOTALL,
+        )
+        normalized = svg_text[:match.start()] + root_tag + svg_text[match.end():]
+        ET.fromstring(normalized)
+        return normalized if normalized.endswith("\n") else normalized + "\n"
+
+    # Other cards are simple SVGs and can safely be serialized with a common
+    # intrinsic canvas while preserving their original viewBox.
     ET.register_namespace("", "http://www.w3.org/2000/svg")
     ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
     root.set("width", str(CARD_WIDTH))
     root.set("height", str(CARD_HEIGHT))
     if "viewBox" not in root.attrib:
-        # Providers normally include a viewBox; derive one only when absent.
         width = root.attrib.get("width", str(CARD_WIDTH)).replace("px", "")
         height = root.attrib.get("height", str(CARD_HEIGHT)).replace("px", "")
         root.set("viewBox", f"0 0 {width} {height}")
