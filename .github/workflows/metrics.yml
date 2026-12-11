@@ -23,7 +23,7 @@ jobs:
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: >-
-            user=hassanakmsazid&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&border_radius=8&card_width=480&card_height=195&disable_animations=true&timezone=Asia/Dhaka
+            user=hassanakmsazid&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&border_radius=8&card_width=480&card_height=260&disable_animations=true&timezone=Asia/Dhaka
           path: metrics/streak.svg
 
       - name: Commit refreshed streak card
