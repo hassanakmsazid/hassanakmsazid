@@ -92,7 +92,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hassanakmsazid&amp;bg_color=0D1117&amp;color=C9D1D9&amp;title_color=58A6FF&amp;line=58A6FF&amp;point=58A6FF&amp;area_color=1F6FEB&amp;area=true&amp;border_color=30363D&amp;radius=4&amp;height=240&amp;days=31&amp;grid=false&amp;custom_title=Commit%20Activity%20-%20Last%2031%20Days" width="100%" alt="Commit activity graph for the last 31 days" />
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hassanakmsazid&amp;bg_color=0D1117&amp;color=C9D1D9&amp;title_color=58A6FF&amp;line=58A6FF&amp;point=58A6FF&amp;area_color=1F6FEB&amp;area=true&amp;border_color=30363D&amp;radius=4&amp;height=600&amp;days=31&amp;grid=false&amp;custom_title=Commit%20Activity%20-%20Last%2031%20Days" width="100%" alt="Commit activity graph for the last 31 days" />
       </a>
     </td>
   </tr>
