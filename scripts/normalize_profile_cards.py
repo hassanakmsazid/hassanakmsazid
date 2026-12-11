@@ -43,7 +43,7 @@ SOURCES = {
         "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language"
         "?username=hassanakmsazid&theme=github_dark"
     ),
-    "commit-activity.svg": (
+    "commit-activity-fit.svg": (
         "https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph"
         "?username=hassanakmsazid"
         "&bg_color=0D1117"
@@ -90,7 +90,7 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
     # The activity graph contains nested SVG and XHTML foreignObject markup.
     # Preserve its provider-generated inner XML byte-for-byte: reserializing
     # it with ElementTree changes namespace prefixes and can break rendering.
-    if source_name == "commit-activity.svg":
+    if source_name == "commit-activity-fit.svg":
         import re
 
         match = re.search(r"<svg\b[^>]*>", svg_text, flags=re.IGNORECASE | re.DOTALL)
