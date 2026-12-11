@@ -20,25 +20,27 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:START -->
 ## TECH STACK & TOOLS
 
-*Technologies and workflows I use across software development and applied AI.*
+### <u>COMFORTABLE WITH</u>
 
-### Comfortable With
-
-**Programming & Development**
+> **Programming & Development**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="42" alt="Python, Visual Studio Code and GitHub" />
   <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="40" alt="Google Colab" title="Google Colab" />
 </p>
 
-**AI Platforms & LLM Engineering**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python_Programming-214A68?style=flat-square" height="22" alt="Python Programming" />
+  <img src="https://img.shields.io/badge/Notebook--Based_Experimentation-214A68?style=flat-square" height="22" alt="Notebook-Based Experimentation" />
+  <img src="https://img.shields.io/badge/Code_Prototyping-214A68?style=flat-square" height="22" alt="Code Prototyping" />
+</p>
+
+> **AI Platforms & LLM Engineering**
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/openrouter/6467F2" height="40" alt="OpenRouter" title="OpenRouter" />
   <img src="https://cdn.simpleicons.org/nvidia/76B900" height="40" alt="NVIDIA NIM" title="NVIDIA NIM" />
 </p>
-
-**Applied AI Workflows**
 
 <p align="left">
   <img src="https://img.shields.io/badge/LLM_API_Integration-214A68?style=flat-square" height="22" alt="LLM API Integration" />
@@ -50,14 +52,18 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Vector_Database_Integration-214A68?style=flat-square" height="22" alt="Vector Database Integration" />
 </p>
 
-### Familiar With
+### <u>FAMILIAR WITH</u>
+
+> **Programming & Version Control**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="42" alt="Java and Git" />
 </p>
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Java_Fundamentals-34495E?style=flat-square" height="22" alt="Java Fundamentals" />
   <img src="https://img.shields.io/badge/OOP_Fundamentals-34495E?style=flat-square" height="22" alt="OOP Fundamentals" />
-  <img src="https://img.shields.io/badge/Version_Control-34495E?style=flat-square" height="22" alt="Version Control" />
+  <img src="https://img.shields.io/badge/Data_Structures_and_Algorithms-34495E?style=flat-square" height="22" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/Git_and_Version_Control_Basics-34495E?style=flat-square" height="22" alt="Git and Version Control Basics" />
 </p>
 <!-- TECH_STACK:END -->
