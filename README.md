@@ -69,7 +69,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:END -->
 
 <!-- GITHUB_ACTIVITY:START -->
-## GITHUB ACTIVITY & CONTRIBUTIONS
+## GITHUB ACTIVITY & ENGINEERING METRICS
 
 ### CONTRIBUTION HISTORY & CONSISTENCY
 
