@@ -57,4 +57,8 @@ jobs:
           fi
 
           git commit -m "chore: refresh profile metrics [skip ci]"
-          git push
+
+          # Rebase on the latest main in case other profile edits landed
+          # while the metrics images were being generated.
+          git pull --rebase origin main
+          git push origin HEAD:main
