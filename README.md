@@ -69,7 +69,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:END -->
 
 <!-- GITHUB_ACTIVITY:START -->
-## GITHUB CONTRIBUTIONS & STREAKS
+## GITHUB ACTIVITY & ENGINEERING STATS
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
@@ -77,6 +77,15 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   </a>
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
     <img src="./metrics/streak.svg" width="49%" alt="Current contribution streak, longest streak and total contributions" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hassanakmsazid&amp;theme=github_dark&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;bg_color=0D1117&amp;border_color=30363D" width="49%" align="top" alt="Top programming languages across repositories" />
+  </a>
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hassanakmsazid&amp;bg_color=0D1117&amp;color=C9D1D9&amp;title_color=58A6FF&amp;line=58A6FF&amp;point=58A6FF&amp;area_color=1F6FEB&amp;area=true&amp;border_color=30363D&amp;radius=4&amp;height=400&amp;days=31&amp;grid=false&amp;custom_title=Commit%20Activity%20-%20Last%2031%20Days" width="49%" align="top" alt="Commit activity graph for the last 31 days" />
   </a>
 </p>
 <!-- GITHUB_ACTIVITY:END -->
