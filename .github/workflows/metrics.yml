@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/metrics.yml"
+      - "scripts/normalize_profile_cards.py"
 
 permissions:
   contents: write
@@ -26,17 +27,20 @@ jobs:
             user=hassanakmsazid&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&border_radius=8&card_width=480&card_height=260&disable_animations=true&timezone=Asia/Dhaka
           path: metrics/streak.svg
 
-      - name: Commit refreshed streak card
+      - name: Generate equal-size SVG cards
+        run: python3 scripts/normalize_profile_cards.py
+
+      - name: Commit refreshed profile cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add metrics/streak.svg
+          git add metrics/
 
           if git diff --cached --quiet; then
-            echo "Contribution streak is unchanged."
+            echo "Profile cards are unchanged."
             exit 0
           fi
 
-          git commit -m "chore: refresh contribution streak [skip ci]"
+          git commit -m "chore: refresh profile cards [skip ci]"
           git pull --rebase origin main
           git push origin HEAD:main
