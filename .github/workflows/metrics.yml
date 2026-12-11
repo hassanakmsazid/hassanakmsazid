@@ -1,4 +1,5 @@
 name: Update Contribution Streak
+# Refreshes provider SVGs and normalizes the generated card source files.
 
 on:
   schedule:
