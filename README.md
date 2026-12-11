@@ -74,20 +74,23 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 ### CONTRIBUTION HISTORY & CONSISTENCY
 
 <p align="center">
-  <img src="./metrics/isocalendar.svg" width="100%" alt="Full-year GitHub isometric contribution calendar" />
+  <img src="./metrics/isocalendar.svg" width="100%" alt="Full-year GitHub isometric contribution calendar with consistency insights" />
 </p>
 
-### ENGINEERING OUTPUT & COLLABORATION
+### ENGINEERING OUTPUT & CONTRIBUTION STREAK
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=hassanakmsazid&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;show=reviews,prs_merged,prs_merged_percentage&amp;custom_title=Engineering%20Output%20%26%20Contributions&amp;theme=dark&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;bg_color=0D1117&amp;border_color=30363D&amp;hide_border=true" alt="GitHub engineering output and contribution statistics" />
+    <img src="https://github-stats-extended.vercel.app/api?username=hassanakmsazid&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;show=reviews,prs_merged,prs_merged_percentage&amp;custom_title=Engineering%20Output&amp;theme=dark&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;bg_color=0D1117&amp;border_color=30363D&amp;card_width=480&amp;line_height=24&amp;number_format=long&amp;disable_animations=true" width="49%" alt="GitHub engineering output statistics" />
+  </a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="./metrics/streak.svg" width="49%" alt="Current GitHub contribution streak, longest streak and total contributions" />
   </a>
 </p>
 
 ### GITHUB ACHIEVEMENTS
 
 <p align="center">
-  <img src="./metrics/achievements.svg" width="100%" alt="GitHub achievements" />
+  GitHub's native achievement badges are available on my <a href="https://github.com/hassanakmsazid">GitHub profile</a>.
 </p>
 <!-- GITHUB_ACTIVITY:END -->
