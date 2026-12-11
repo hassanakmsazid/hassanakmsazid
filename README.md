@@ -67,3 +67,27 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Git_and_Version_Control_Basics-34495E?style=flat-square" height="22" alt="Git and Version Control Basics" />
 </p>
 <!-- TECH_STACK:END -->
+
+<!-- GITHUB_ACTIVITY:START -->
+## GITHUB ACTIVITY & CONTRIBUTIONS
+
+### CONTRIBUTION HISTORY & CONSISTENCY
+
+<p align="center">
+  <img src="./metrics/isocalendar.svg" width="100%" alt="Full-year GitHub isometric contribution calendar" />
+</p>
+
+### ENGINEERING OUTPUT & COLLABORATION
+
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api?username=hassanakmsazid&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;show=reviews,prs_merged,prs_merged_percentage&amp;custom_title=Engineering%20Output%20%26%20Contributions&amp;theme=dark&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;bg_color=0D1117&amp;border_color=30363D&amp;hide_border=true" alt="GitHub engineering output and contribution statistics" />
+  </a>
+</p>
+
+### GITHUB ACHIEVEMENTS
+
+<p align="center">
+  <img src="./metrics/achievements.svg" width="100%" alt="GitHub achievements" />
+</p>
+<!-- GITHUB_ACTIVITY:END -->
