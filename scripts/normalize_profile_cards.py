@@ -94,7 +94,11 @@ def normalize_svg(svg_text: str, source_name: str) -> str:
     ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
     root.set("width", str(CARD_WIDTH))
     root.set("height", str(CARD_HEIGHT))
-    root.set("viewBox", f"0 0 {CARD_WIDTH} {CARD_HEIGHT}")
+    if "viewBox" not in root.attrib:
+        # Providers normally include a viewBox; derive one only when absent.
+        width = root.attrib.get("width", str(CARD_WIDTH)).replace("px", "")
+        height = root.attrib.get("height", str(CARD_HEIGHT)).replace("px", "")
+        root.set("viewBox", f"0 0 {width} {height}")
     root.set("preserveAspectRatio", "none")
 
     normalized = ET.tostring(root, encoding="unicode")
