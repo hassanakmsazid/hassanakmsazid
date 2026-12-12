@@ -214,8 +214,8 @@ def format_views(count: int) -> str:
 def render_video_card(video: dict[str, Any] | None, width: str) -> str:
     if not video:
         return (
-            f'<td width="{width}" align="center" valign="top">'
-            '<sub>Video slot</sub></td>'
+            f'<td width="{width}" align="center" valign="middle">'
+            '<sub>NO VIDEOS AVAILABLE</sub></td>'
         )
 
     video_id = video["id"]
@@ -235,14 +235,16 @@ def render_video_card(video: dict[str, Any] | None, width: str) -> str:
     )
 
 
-def render_video_table(videos: list[dict[str, Any]]) -> str:
+def render_video_table(videos: list[dict[str, Any]], title: str) -> str:
     cells = [
         render_video_card(videos[index] if index < len(videos) else None, "33.33%")
         for index in range(3)
     ]
     return (
-        '<table width="100%" align="center" border="1" cellpadding="8" cellspacing="0">'
-        "<tbody><tr>"
+        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
+        "<tbody>"
+        f'<tr><th colspan="3" align="left">{html.escape(title)}</th></tr>'
+        "<tr>"
         + "".join(cells)
         + "</tr></tbody></table>"
     )
@@ -255,30 +257,28 @@ def render_dashboard(
     top_shorts: list[dict[str, Any]],
 ) -> str:
     shorts_row = (
-        '<table width="100%" align="center" border="1" cellpadding="8" cellspacing="0">'
+        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
         "<tbody><tr>"
         '<td width="50%" valign="top">'
-        '<h3 align="left">LATEST SHORTS:</h3>'
-        f"{render_video_table(latest_shorts)}"
+        f'{render_video_table(latest_shorts, "LATEST SHORTS:")}'
         "</td>"
         '<td width="50%" valign="top">'
-        '<h3 align="left">MOST VIEWED SHORTS:</h3>'
-        f"{render_video_table(top_shorts)}"
+        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:")}'
         "</td>"
         "</tr></tbody></table>"
     )
 
     return "\n\n".join(
         [
-            '<h3 align="left">LATEST LONG-FORM VIDEOS:</h3>',
-            render_video_table(latest_longform),
-            '<h3 align="left">MOST VIEWED LONG-FORM VIDEOS:</h3>',
-            render_video_table(top_longform),
+            render_video_table(latest_longform, "LATEST LONG-FORM VIDEOS:"),
+            render_video_table(top_longform, "MOST VIEWED LONG-FORM VIDEOS:"),
             shorts_row,
-            '<p align="right"><sub>Automatically refreshed daily from YouTube public data.</sub></p>',
+            '<table width="100%" border="0" cellpadding="4" cellspacing="0">'
+            '<tbody><tr><td align="right"><sub>'
+            "Automatically refreshed daily from YouTube public data."
+            "</sub></td></tr></tbody></table>",
         ]
     )
-
 
 def update_readme(generated_html: str) -> None:
     readme = os.path.join(os.path.dirname(__file__), "..", ROOT_README)
