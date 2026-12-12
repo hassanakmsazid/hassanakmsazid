@@ -215,7 +215,7 @@ def render_video_card(video: dict[str, Any] | None, width: str) -> str:
     if not video:
         return (
             f'<td width="{width}" align="center" valign="middle">'
-            '<sub>NO VIDEOS AVAILABLE</sub></td>'
+            '<sub>LOADING</sub></td>'
         )
 
     video_id = video["id"]
@@ -241,7 +241,8 @@ def render_video_table(videos: list[dict[str, Any]], title: str) -> str:
         for index in range(3)
     ]
     return (
-        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
+        '<table width="100%" style="width:100%; display:table; table-layout:fixed;" border="1" cellpadding="10" cellspacing="0">'
+        "<colgroup><col width=\"33.33%\" /><col width=\"33.33%\" /><col width=\"33.33%\" /></colgroup>"
         "<tbody>"
         f'<tr><th colspan="3" align="left">{html.escape(title)}</th></tr>'
         "<tr>"
@@ -257,7 +258,8 @@ def render_dashboard(
     top_shorts: list[dict[str, Any]],
 ) -> str:
     shorts_row = (
-        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
+        '<table width="100%" style="width:100%; display:table; table-layout:fixed;" border="1" cellpadding="10" cellspacing="0">'
+        "<colgroup><col width=\"50%\" /><col width=\"50%\" /></colgroup>"
         "<tbody><tr>"
         '<td width="50%" valign="top">'
         f'{render_video_table(latest_shorts, "LATEST SHORTS:")}'
@@ -273,10 +275,7 @@ def render_dashboard(
             render_video_table(latest_longform, "LATEST LONG-FORM VIDEOS:"),
             render_video_table(top_longform, "MOST VIEWED LONG-FORM VIDEOS:"),
             shorts_row,
-            '<table width="100%" border="0" cellpadding="4" cellspacing="0">'
-            '<tbody><tr><td align="right"><sub>'
-            "Automatically refreshed daily from YouTube public data."
-            "</sub></td></tr></tbody></table>",
+            '<p align="right"><sub>Automatically refreshed daily from YouTube public data.</sub></p>',
         ]
     )
 
