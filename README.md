@@ -22,7 +22,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 
 <h3 align="left"><u>COMFORTABLE WITH:</u></h3>
 
-<p align="left"><strong>Programming &amp; Development:</strong></p>
+<p align="center"><strong><u>Programming &amp; Development</u></strong></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="42" alt="Python, Visual Studio Code and GitHub" />
@@ -35,7 +35,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Code_Prototyping-214A68?style=flat-square" height="22" alt="Code Prototyping" />
 </p>
 
-<p align="left"><strong>AI Platforms &amp; LLM Engineering:</strong></p>
+<p align="center"><strong><u>AI Platforms &amp; LLM Engineering</u></strong></p>
 
 <p align="center">
   <img src="./assets/openrouter-tile.svg" width="42" height="42" alt="OpenRouter rounded-square logo" />
@@ -54,7 +54,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 
 <h3 align="left"><u>FAMILIAR WITH:</u></h3>
 
-<p align="left"><strong>Programming &amp; Version Control:</strong></p>
+<p align="center"><strong><u>Programming &amp; Version Control</u></strong></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="42" alt="Java and Git" />
