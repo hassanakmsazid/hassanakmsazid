@@ -17,6 +17,16 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 
 <!-- ABOUT_ME:END -->
 
+<!-- OTHER_PROFILES:START -->
+## OTHER PROFILES
+
+<p align="left">
+  <a href="https://leetcode.com/u/hassanakmsazid/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
+  </a>
+</p>
+<!-- OTHER_PROFILES:END -->
+
 <!-- CONTACT:START -->
 ## CONNECT WITH ME
 
@@ -26,9 +36,6 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   </a>
   <a href="https://www.linkedin.com/in/hassanakmsazid/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/hassanakmsazid/">
-    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
   </a>
   <a href="https://discord.gg/Qds6TCvA7r">
     <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" />
