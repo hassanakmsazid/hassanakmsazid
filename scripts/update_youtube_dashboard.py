@@ -311,7 +311,24 @@ def main() -> int:
     print(f"Resolved channel: {channel_title} ({channel_id})")
 
     print(f"Reading channel uploads playlist: {uploads_playlist_id}", flush=True)
-    upload_ids = list_playlist_video_ids(uploads_playlist_id, "uploads")
+    try:
+        upload_ids = list_playlist_video_ids(uploads_playlist_id, "uploads")
+    except RuntimeError as error:
+        message = str(error).lower()
+        is_playlist_not_found = (
+            "playlistnotfound" in message
+            or ("playlist" in message and "cannot be found" in message)
+            or ("playlist" in message and "not found" in message)
+        )
+        if not is_playlist_not_found:
+            raise
+        print(
+            "WARNING: The channel uploads playlist is not currently accessible. "
+            "The long-form panels will remain empty until public uploads are "
+            "available.",
+            flush=True,
+        )
+        upload_ids = []
     print(f"Uploads playlist returned {len(upload_ids)} videos.", flush=True)
 
     print(f"Reading Shorts playlist: {SHORTS_PLAYLIST_ID}", flush=True)
@@ -337,7 +354,10 @@ def main() -> int:
     print(f"Shorts playlist returned {len(shorts_ids)} videos.", flush=True)
 
     if not upload_ids:
-        raise RuntimeError("The channel's public uploads playlist contains no videos.")
+        print(
+            "The channel currently has no retrievable public uploads. "
+            "The long-form panels will remain empty until videos are published."
+        )
     if not shorts_ids:
         print(
             "Shorts playlist currently has no videos. "
