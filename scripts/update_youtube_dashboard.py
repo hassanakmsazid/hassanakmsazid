@@ -265,11 +265,11 @@ def render_dashboard(
     shorts_row = (
         '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
         "<tbody><tr>"
-        '<td width="420" valign="top">'
-        f'{render_video_table(latest_shorts, "LATEST SHORTS:", "140")}'
+        '<td width="50%" valign="top">'
+        f'{render_video_table(latest_shorts, "LATEST SHORTS:", "110")}'
         "</td>"
-        '<td width="420" valign="top">'
-        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:", "140")}'
+        '<td width="50%" valign="top">'
+        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:", "110")}'
         "</td>"
         "</tr></tbody></table>"
     )
