@@ -31,7 +31,7 @@ jobs:
 
       - name: Generate YouTube dashboard
         env:
-          YOUTUBE_API_KEY: \${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python scripts/update_youtube_dashboard.py
 
       - name: Commit updated dashboard
