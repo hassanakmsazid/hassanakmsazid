@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hassanakmsazid/hassanakmsazid/cd51b3deb9d22345cd5d816932e82f1cde1d2e06/assets/banner.svg" width="100%" alt="HASSAN A. K. M. SAZID - Personal Brand Banner" />
+  <img src="https://raw.githubusercontent.com/hassanakmsazid/hassanakmsazid/8fbb4af59753ccc2e2082bc0b87f6ab446187f0c/assets/banner.svg" width="100%" alt="HASSAN A. K. M. SAZID - Personal Brand Banner" />
 </div>
 
 <br />
