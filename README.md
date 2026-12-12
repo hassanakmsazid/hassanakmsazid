@@ -17,6 +17,31 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 
 <!-- ABOUT_ME:END -->
 
+<!-- CONTACT:START -->
+## CONNECT WITH ME
+
+<p align="left">
+  <a href="mailto:hassanakmsazid@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/hassanakmsazid/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/hassanakmsazid/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="https://discord.gg/Qds6TCvA7r">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://www.instagram.com/sazid_mugdho/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/sazid.mugdho">
+    <img src="https://img.shields.io/badge/FACEBOOK-0866FF?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
+  </a>
+</p>
+<!-- CONTACT:END -->
+
 <!-- TECH_STACK:START -->
 ## TECH STACK & TOOLS
 
