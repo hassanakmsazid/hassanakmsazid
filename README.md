@@ -5,76 +5,43 @@
 <br />
 
 <!-- ABOUT_ME:START -->
-## ABOUT ME
+<h2 align="center">ABOUT ME</h2>
 
-*I'm rarely satisfied knowing that something works. I want to understand why it works, what happens beneath the surface, and where it breaks.*
+<p align="center"><em>I'm rarely satisfied knowing that something works. I want to understand why it works, what happens beneath the surface, and where it breaks.</em></p>
 
-As a Computer Science undergraduate at **BRAC University**, I'm drawn to the challenges and possibilities across **Applied AI & ML Engineering, Software Engineering, Systems Design, and Data Science**. What fascinates me most is the mechanics behind the abstractions: how models behave and fail, how noisy data becomes meaningful signal, how modular software fits together, and what keeps distributed systems resilient under real-world workloads. Rather than simply accepting how things work on paper, I question assumptions, experiment with different approaches, and test my understanding by building.
+<p align="center">As a Computer Science undergraduate at <strong>BRAC University</strong>, I'm drawn to the challenges and possibilities across <strong>Applied AI &amp; ML Engineering, Software Engineering, Systems Design, and Data Science</strong>. What fascinates me most is the mechanics behind the abstractions: how models behave and fail, how noisy data becomes meaningful signal, how modular software fits together, and what keeps distributed systems resilient under real-world workloads. Rather than simply accepting how things work on paper, I question assumptions, experiment with different approaches, and test my understanding by building.</p>
 
-> **Technology is where I explore. Engineering is how I solve problems. Creativity is how I give ideas a voice.**
+<p align="center"><strong>Technology is where I explore. Engineering is how I solve problems. Creativity is how I give ideas a voice.</strong></p>
 
-Beyond code, that same curiosity drives my **content creation and video editing**. Whether I'm exploring emerging technologies, experimenting with creative tools, or shaping a visual story, I enjoy the process of experimenting, refining, and bringing unconventional ideas to life.
-
+<p align="center">Beyond code, that same curiosity drives my <strong>content creation and video editing</strong>. Whether I'm exploring emerging technologies, experimenting with creative tools, or shaping a visual story, I enjoy the process of experimenting, refining, and bringing unconventional ideas to life.</p>
 <!-- ABOUT_ME:END -->
 
-<!-- OTHER_PROFILES:START -->
-## OTHER PROFILES
-
-<p align="left">
-  <a href="https://leetcode.com/u/hassanakmsazid/">
-    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
-  </a>
-</p>
-<!-- OTHER_PROFILES:END -->
-
-<!-- CONTACT:START -->
-## CONNECT WITH ME
-
-<p align="left">
-  <a href="mailto:hassanakmsazid@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/hassanakmsazid/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discord.gg/Qds6TCvA7r">
-    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://www.instagram.com/sazid_mugdho/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/sazid.mugdho">
-    <img src="https://img.shields.io/badge/FACEBOOK-0866FF?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
-  </a>
-</p>
-<!-- CONTACT:END -->
-
 <!-- TECH_STACK:START -->
-## TECH STACK & TOOLS
+<h2 align="center">TECH STACK &amp; TOOLS</h2>
 
-### <u>COMFORTABLE WITH</u>
+<h3 align="center"><u>COMFORTABLE WITH</u></h3>
 
-> **Programming & Development**
+<p align="center"><strong>Programming & Development</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="42" alt="Python, Visual Studio Code and GitHub" />
   <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="40" alt="Google Colab" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Python_Programming-214A68?style=flat-square" height="22" alt="Python Programming" />
   <img src="https://img.shields.io/badge/Notebook--Based_Experimentation-214A68?style=flat-square" height="22" alt="Notebook-Based Experimentation" />
   <img src="https://img.shields.io/badge/Code_Prototyping-214A68?style=flat-square" height="22" alt="Code Prototyping" />
 </p>
 
-> **AI Platforms & LLM Engineering**
+<p align="center"><strong>AI Platforms & LLM Engineering</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="./assets/openrouter-tile.svg" width="42" height="42" alt="OpenRouter rounded-square logo" />
   <img src="./assets/nvidia-nim-tile.svg" width="42" height="42" alt="NVIDIA NIM rounded-square logo" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/LLM_API_Integration-214A68?style=flat-square" height="22" alt="LLM API Integration" />
   <img src="https://img.shields.io/badge/Model_Experimentation-214A68?style=flat-square" height="22" alt="Model Experimentation" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-214A68?style=flat-square" height="22" alt="Prompt Engineering" />
@@ -84,15 +51,15 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Vector_Database_Integration-214A68?style=flat-square" height="22" alt="Vector Database Integration" />
 </p>
 
-### <u>FAMILIAR WITH</u>
+<h3 align="center"><u>FAMILIAR WITH</u></h3>
 
-> **Programming & Version Control**
+<p align="center"><strong>Programming & Version Control</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="42" alt="Java and Git" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Java_Fundamentals-34495E?style=flat-square" height="22" alt="Java Fundamentals" />
   <img src="https://img.shields.io/badge/OOP_Fundamentals-34495E?style=flat-square" height="22" alt="OOP Fundamentals" />
   <img src="https://img.shields.io/badge/Data_Structures_and_Algorithms-34495E?style=flat-square" height="22" alt="Data Structures and Algorithms" />
@@ -101,7 +68,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:END -->
 
 <!-- GITHUB_ACTIVITY:START -->
-## GITHUB ACTIVITY & ENGINEERING STATS
+<h2 align="center">GITHUB ACTIVITY &amp; ENGINEERING STATS</h2>
 
 <table width="100%" align="center">
   <colgroup>
@@ -134,3 +101,35 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   </tr>
 </table>
 <!-- GITHUB_ACTIVITY:END -->
+
+<!-- OTHER_PROFILES:START -->
+<h2 align="center">OTHER PROFILES:</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/hassanakmsazid/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
+  </a>
+</p>
+<!-- OTHER_PROFILES:END -->
+
+<!-- CONTACT:START -->
+<h2 align="center">CONNECT WITH ME:</h2>
+
+<p align="center">
+  <a href="mailto:hassanakmsazid@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/hassanakmsazid/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://discord.gg/Qds6TCvA7r">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://www.instagram.com/sazid_mugdho/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/sazid.mugdho">
+    <img src="https://img.shields.io/badge/FACEBOOK-0866FF?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
+  </a>
+</p>
+<!-- CONTACT:END -->
