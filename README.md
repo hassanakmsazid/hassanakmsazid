@@ -5,7 +5,7 @@
 <br />
 
 <!-- ABOUT_ME:START -->
-## ABOUT ME
+## ABOUT ME:
 
 *I'm rarely satisfied knowing that something works. I want to understand why it works, what happens beneath the surface, and where it breaks.*
 
@@ -18,11 +18,11 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- ABOUT_ME:END -->
 
 <!-- TECH_STACK:START -->
-<h2 align="left">TECH STACK &amp; TOOLS</h2>
+<h2 align="left">TECH STACK &amp; TOOLS:</h2>
 
-<h3 align="left"><u>COMFORTABLE WITH</u></h3>
+<h3 align="left"><u>COMFORTABLE WITH:</u></h3>
 
-<p align="center"><strong>Programming & Development</strong></p>
+<p align="left"><strong>Programming &amp; Development:</strong></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,vscode,github&theme=dark" height="42" alt="Python, Visual Studio Code and GitHub" />
@@ -35,7 +35,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Code_Prototyping-214A68?style=flat-square" height="22" alt="Code Prototyping" />
 </p>
 
-<p align="center"><strong>AI Platforms & LLM Engineering</strong></p>
+<p align="left"><strong>AI Platforms &amp; LLM Engineering:</strong></p>
 
 <p align="center">
   <img src="./assets/openrouter-tile.svg" width="42" height="42" alt="OpenRouter rounded-square logo" />
@@ -52,9 +52,9 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Vector_Database_Integration-214A68?style=flat-square" height="22" alt="Vector Database Integration" />
 </p>
 
-<h3 align="left"><u>FAMILIAR WITH</u></h3>
+<h3 align="left"><u>FAMILIAR WITH:</u></h3>
 
-<p align="center"><strong>Programming & Version Control</strong></p>
+<p align="left"><strong>Programming &amp; Version Control:</strong></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,git&theme=dark" height="42" alt="Java and Git" />
@@ -69,7 +69,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:END -->
 
 <!-- GITHUB_ACTIVITY:START -->
-<h2 align="left">GITHUB ACTIVITY &amp; ENGINEERING STATS</h2>
+<h2 align="left">GITHUB ACTIVITY &amp; ENGINEERING STATS:</h2>
 
 <table width="100%" align="center">
   <colgroup>
