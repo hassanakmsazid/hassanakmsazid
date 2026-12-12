@@ -263,13 +263,15 @@ def render_dashboard(
     top_shorts: list[dict[str, Any]],
 ) -> str:
     shorts_row = (
-        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
+        # Keep the two panels at half of the full 840px dashboard width.
+        # No outer cell padding: the nested tables provide their own spacing.
+        '<table width="100%" border="1" cellpadding="0" cellspacing="0">'
         "<tbody><tr>"
-        '<td width="50%" valign="top">'
-        f'{render_video_table(latest_shorts, "LATEST SHORTS:", "110")}'
+        '<td width="420" valign="top">'
+        f'{render_video_table(latest_shorts, "LATEST SHORTS:", "120")}'
         "</td>"
-        '<td width="50%" valign="top">'
-        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:", "110")}'
+        '<td width="420" valign="top">'
+        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:", "120")}'
         "</td>"
         "</tr></tbody></table>"
     )
