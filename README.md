@@ -18,9 +18,9 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- ABOUT_ME:END -->
 
 <!-- TECH_STACK:START -->
-<h2 align="center">TECH STACK &amp; TOOLS</h2>
+<h2 align="left">TECH STACK &amp; TOOLS</h2>
 
-<h3 align="center"><u>COMFORTABLE WITH</u></h3>
+<h3 align="left"><u>COMFORTABLE WITH</u></h3>
 
 <p align="center"><strong>Programming & Development</strong></p>
 
@@ -52,7 +52,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <img src="https://img.shields.io/badge/Vector_Database_Integration-214A68?style=flat-square" height="22" alt="Vector Database Integration" />
 </p>
 
-<h3 align="center"><u>FAMILIAR WITH</u></h3>
+<h3 align="left"><u>FAMILIAR WITH</u></h3>
 
 <p align="center"><strong>Programming & Version Control</strong></p>
 
@@ -69,7 +69,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- TECH_STACK:END -->
 
 <!-- GITHUB_ACTIVITY:START -->
-<h2 align="center">GITHUB ACTIVITY &amp; ENGINEERING STATS</h2>
+<h2 align="left">GITHUB ACTIVITY &amp; ENGINEERING STATS</h2>
 
 <table width="100%" align="center">
   <colgroup>
@@ -104,7 +104,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- GITHUB_ACTIVITY:END -->
 
 <!-- OTHER_PROFILES:START -->
-<h2 align="center">OTHER PROFILES:</h2>
+<h2 align="left">OTHER PROFILES:</h2>
 
 <p align="center">
   <a href="https://leetcode.com/u/hassanakmsazid/">
@@ -114,7 +114,7 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <!-- OTHER_PROFILES:END -->
 
 <!-- CONTACT:START -->
-<h2 align="center">CONNECT WITH ME:</h2>
+<h2 align="left">CONNECT WITH ME:</h2>
 
 <p align="center">
   <a href="mailto:hassanakmsazid@gmail.com">
