@@ -4,6 +4,10 @@
 
 <br />
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hassanakmsazid&amp;label=PROFILE+VIEWS&amp;color=2F81F7&amp;style=flat-square" alt="GitHub profile views counter" />
+</p>
+
 <!-- ABOUT_ME:START -->
 ## ABOUT ME:
 
