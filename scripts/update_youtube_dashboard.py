@@ -310,20 +310,31 @@ def main() -> int:
     channel_id, channel_title, uploads_playlist_id = resolve_channel()
     print(f"Resolved channel: {channel_title} ({channel_id})")
 
+    print(f"Reading channel uploads playlist: {uploads_playlist_id}", flush=True)
     upload_ids = list_playlist_video_ids(uploads_playlist_id, "uploads")
+    print(f"Uploads playlist returned {len(upload_ids)} videos.", flush=True)
+
+    print(f"Reading Shorts playlist: {SHORTS_PLAYLIST_ID}", flush=True)
     try:
         shorts_ids = list_playlist_video_ids(SHORTS_PLAYLIST_ID, "Shorts")
     except RuntimeError as error:
-        message = str(error)
-        if "playlistNotFound" not in message and "playlist cannot be found" not in message:
+        message = str(error).lower()
+        is_playlist_not_found = (
+            "playlistnotfound" in message
+            or ("playlist" in message and "cannot be found" in message)
+            or ("playlist" in message and "not found" in message)
+        )
+        if not is_playlist_not_found:
             raise
         print(
             "WARNING: The Shorts playlist is not currently accessible to the "
             "YouTube API. Long-form sections will still update; Shorts panels "
             "will stay empty until the playlist is public/unlisted and its ID "
-            "is confirmed."
+            "is confirmed.",
+            flush=True,
         )
         shorts_ids = []
+    print(f"Shorts playlist returned {len(shorts_ids)} videos.", flush=True)
 
     if not upload_ids:
         raise RuntimeError("The channel's public uploads playlist contains no videos.")
