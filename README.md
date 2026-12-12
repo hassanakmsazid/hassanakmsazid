@@ -110,6 +110,9 @@ Beyond code, that same curiosity drives my **content creation and video editing*
   <a href="https://leetcode.com/u/hassanakmsazid/">
     <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" />
   </a>
+  <a href="https://www.youtube.com/@CyanideAI">
+    <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" />
+  </a>
 </p>
 <!-- OTHER_PROFILES:END -->
 
