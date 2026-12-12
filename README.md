@@ -103,6 +103,14 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 </table>
 <!-- GITHUB_ACTIVITY:END -->
 
+<!-- YOUTUBE_DASHBOARD:START -->
+<h2 align="left">CONTENT &amp; CREATIVE WORK:</h2>
+
+<!-- YOUTUBE_DASHBOARD_CONTENT:START -->
+<p align="center"><sub>The video dashboard will populate automatically after the first successful GitHub Actions run.</sub></p>
+<!-- YOUTUBE_DASHBOARD_CONTENT:END -->
+<!-- YOUTUBE_DASHBOARD:END -->
+
 <!-- OTHER_PROFILES:START -->
 <h2 align="left">OTHER PROFILES:</h2>
 
