@@ -107,7 +107,17 @@ Beyond code, that same curiosity drives my **content creation and video editing*
 <h2 align="left">CONTENT &amp; CREATIVE WORK:</h2>
 
 <!-- YOUTUBE_DASHBOARD_CONTENT:START -->
-<p align="center"><sub>The video dashboard will populate automatically after the first successful GitHub Actions run.</sub></p>
+<h3 align="left">LATEST LONG-FORM VIDEOS:</h3>
+
+<table width="100%" align="center" border="1" cellpadding="8" cellspacing="0"><tbody><tr><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td></tr></tbody></table>
+
+<h3 align="left">MOST VIEWED LONG-FORM VIDEOS:</h3>
+
+<table width="100%" align="center" border="1" cellpadding="8" cellspacing="0"><tbody><tr><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td></tr></tbody></table>
+
+<table width="100%" align="center" border="1" cellpadding="8" cellspacing="0"><tbody><tr><td width="50%" valign="top"><h3 align="left">LATEST SHORTS:</h3><table width="100%" align="center" border="1" cellpadding="8" cellspacing="0"><tbody><tr><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td></tr></tbody></table></td><td width="50%" valign="top"><h3 align="left">MOST VIEWED SHORTS:</h3><table width="100%" align="center" border="1" cellpadding="8" cellspacing="0"><tbody><tr><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td><td width="33.33%" align="center" valign="top"><sub>Video slot</sub></td></tr></tbody></table></td></tr></tbody></table>
+
+<p align="right"><sub>Automatically refreshed daily from YouTube public data.</sub></p>
 <!-- YOUTUBE_DASHBOARD_CONTENT:END -->
 <!-- YOUTUBE_DASHBOARD:END -->
 
