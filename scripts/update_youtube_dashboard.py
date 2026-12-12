@@ -111,37 +111,6 @@ def resolve_channel() -> tuple[str, str, str]:
     return channel_id, channel_title, uploads_id
 
 
-def validate_shorts_playlist(channel_id: str) -> None:
-    payload = api_get(
-        "playlists",
-        {
-            "part": "snippet,status",
-            "id": SHORTS_PLAYLIST_ID,
-            "maxResults": "1",
-        },
-    )
-    items = payload.get("items", [])
-    if not items:
-        raise RuntimeError(
-            "The Shorts playlist could not be found. Confirm that "
-            "PLYQnsZCggLaQ is public and the playlist URL is correct."
-        )
-
-    playlist = items[0]
-    playlist_owner = playlist.get("snippet", {}).get("channelId", "")
-    privacy = playlist.get("status", {}).get("privacyStatus", "")
-    if privacy == "private":
-        raise RuntimeError(
-            "The Shorts playlist is private. Change its visibility to Public "
-            "or Unlisted so GitHub Actions can read it."
-        )
-    if playlist_owner and playlist_owner != channel_id:
-        raise RuntimeError(
-            "The supplied Shorts playlist belongs to a different channel "
-            "than @CyanideAI. Please use a playlist owned by Cyanide AI."
-        )
-
-
 def list_playlist_video_ids(playlist_id: str, description: str) -> list[str]:
     video_ids: list[str] = []
     seen: set[str] = set()
@@ -341,15 +310,15 @@ def main() -> int:
     channel_id, channel_title, uploads_playlist_id = resolve_channel()
     print(f"Resolved channel: {channel_title} ({channel_id})")
 
-    validate_shorts_playlist(channel_id)
     upload_ids = list_playlist_video_ids(uploads_playlist_id, "uploads")
     shorts_ids = list_playlist_video_ids(SHORTS_PLAYLIST_ID, "Shorts")
 
     if not upload_ids:
         raise RuntimeError("The channel's public uploads playlist contains no videos.")
     if not shorts_ids:
-        raise RuntimeError(
-            "The Dashboard Shorts playlist is empty. Add your Shorts to it first."
+        print(
+            "Shorts playlist currently has no videos. "
+            "The Shorts panels will remain empty until videos are added."
         )
 
     print(
