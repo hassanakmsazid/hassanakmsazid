@@ -235,14 +235,19 @@ def render_video_card(video: dict[str, Any] | None, width: str) -> str:
     )
 
 
-def render_video_table(videos: list[dict[str, Any]], title: str) -> str:
+def render_video_table(
+    videos: list[dict[str, Any]],
+    title: str,
+    cell_width: str = "280",
+) -> str:
+    # GitHub strips inline CSS from README HTML. Fixed pixel widths on the
+    # cells provide real intrinsic width even when every slot is empty.
     cells = [
-        render_video_card(videos[index] if index < len(videos) else None, "33.33%")
+        render_video_card(videos[index] if index < len(videos) else None, cell_width)
         for index in range(3)
     ]
     return (
-        '<table width="100%" style="width:100%; display:table; table-layout:fixed;" border="1" cellpadding="10" cellspacing="0">'
-        "<colgroup><col width=\"33.33%\" /><col width=\"33.33%\" /><col width=\"33.33%\" /></colgroup>"
+        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
         "<tbody>"
         f'<tr><th colspan="3" align="left">{html.escape(title)}</th></tr>'
         "<tr>"
@@ -258,14 +263,13 @@ def render_dashboard(
     top_shorts: list[dict[str, Any]],
 ) -> str:
     shorts_row = (
-        '<table width="100%" style="width:100%; display:table; table-layout:fixed;" border="1" cellpadding="10" cellspacing="0">'
-        "<colgroup><col width=\"50%\" /><col width=\"50%\" /></colgroup>"
+        '<table width="100%" border="1" cellpadding="10" cellspacing="0">'
         "<tbody><tr>"
-        '<td width="50%" valign="top">'
-        f'{render_video_table(latest_shorts, "LATEST SHORTS:")}'
+        '<td width="420" valign="top">'
+        f'{render_video_table(latest_shorts, "LATEST SHORTS:", "140")}'
         "</td>"
-        '<td width="50%" valign="top">'
-        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:")}'
+        '<td width="420" valign="top">'
+        f'{render_video_table(top_shorts, "MOST VIEWED SHORTS:", "140")}'
         "</td>"
         "</tr></tbody></table>"
     )
