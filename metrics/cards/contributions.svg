@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 261" fill="none" role="img" aria-labelledby="descId" preserveAspectRatio="none">
         <title id="titleId">GitHub Contributions, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 35, Total PRs: 2, Total PRs Merged: 1, Merged PRs Percentage: 50.00, Total PRs Reviewed: 0, Total Issues: 1, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 89, Total PRs: 3, Total PRs Merged: 3, Merged PRs Percentage: 100.00, Total PRs Reviewed: 0, Total Issues: 1, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 248.03257926174243;
+        stroke-dashoffset: 245.68921083050125;
       }
     }
   
@@ -132,7 +132,7 @@
     </svg>
   
       <text class="stat  bold" x="25" y="12.5">Total Commits:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="commits">35</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="commits">89</text>
     </g>
   </g><g transform="translate(0, 48)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -142,7 +142,7 @@
     </svg>
   
       <text class="stat  bold" x="25" y="12.5">Total PRs:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs">2</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs">3</text>
     </g>
   </g><g transform="translate(0, 72)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -152,7 +152,7 @@
     </svg>
   
       <text class="stat  bold" x="25" y="12.5">Total PRs Merged:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs_merged">1</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs_merged">3</text>
     </g>
   </g><g transform="translate(0, 96)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -162,7 +162,7 @@
     </svg>
   
       <text class="stat  bold" x="25" y="12.5">Merged PRs Percentage:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs_merged_percentage">50.00 %</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs_merged_percentage">100.00 %</text>
     </g>
   </g><g transform="translate(0, 120)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
